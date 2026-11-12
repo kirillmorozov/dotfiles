@@ -179,3 +179,6 @@ trusted_hash = "sha256:9940bd060d74d0395cc306ab07c5bc891f13a51dc921bb059b4914d64
 
 [mcp_servers.atlassian]
 url = "https://mcp.atlassian.com/v2/mcp"
+
+[projects."/home/kmorozov/Development/github/kirillmorozov/dotfiles"]
+trust_level = "trusted"
