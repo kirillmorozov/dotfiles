@@ -1,5 +1,7 @@
 ---
 development_machine_directory_mapping:
+  - source: "{{ playbook_dir }}/claude"
+    target: "~/.claude"
   - source: "{{ playbook_dir }}/codex"
     target: "~/.codex"
   - source: "{{ playbook_dir }}/fish"
