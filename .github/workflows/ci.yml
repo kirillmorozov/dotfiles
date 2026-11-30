@@ -23,7 +23,7 @@ jobs:
 
       - name: Actionlint
         # yamllint disable-line rule:line-length
-        uses: devops-actions/actionlint@216abcda9203ffeaeb953db1b151c94e1927c5bf  # v1.0.0
+        uses: devops-actions/actionlint@1127887bc5b38beddaafc906b5f293430ef6d255  # v2.0.1
 
       - name: Lint YAML Files
         # yamllint disable-line rule:line-length
