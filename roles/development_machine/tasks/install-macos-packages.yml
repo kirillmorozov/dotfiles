@@ -4,6 +4,7 @@
     state: latest
     package:
       - btop
+      - claude-code
       - difftastic
       - eza
       - fd
