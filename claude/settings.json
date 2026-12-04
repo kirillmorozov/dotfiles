@@ -1,0 +1,83 @@
+{
+  "enabledPlugins": {
+    "atlassian@claude-plugins-official": true,
+    "cc-skills-golang@samber": true,
+    "go@personal": true,
+    "i-have-adhd@i-have-adhd": true,
+    "jj@personal": true,
+    "modern-go-guidelines@goland-claude-marketplace": true,
+    "ponytail@ponytail": true,
+    "shell@personal": true,
+    "skills@personal": true,
+    "yaml@personal": true
+  },
+  "extraKnownMarketplaces": {
+    "goland-claude-marketplace": {
+      "source": {
+        "repo": "JetBrains/go-modern-guidelines",
+        "source": "github"
+      }
+    },
+    "i-have-adhd": {
+      "source": {
+        "repo": "ayghri/i-have-adhd",
+        "source": "github"
+      }
+    },
+    "personal": {
+      "source": {
+        "repo": "kirillmorozov/agentic",
+        "source": "github"
+      }
+    },
+    "ponytail": {
+      "source": {
+        "repo": "DietrichGebert/ponytail",
+        "source": "github"
+      }
+    },
+    "samber": {
+      "source": {
+        "repo": "samber/cc",
+        "source": "github"
+      }
+    }
+  },
+  "model": "opus",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "high"
+    }
+  },
+  "outputStyle": "Concise",
+  "permissions": {
+    "defaultMode": "auto",
+    "deny": [
+      "Bash(git *)",
+      "Bash(terraform apply *)",
+      "Bash(terraform destroy *)",
+      "Bash(terraform force-unlock *)",
+      "Bash(terraform import *)",
+      "Bash(terraform refresh *)",
+      "Bash(terraform state mv *)",
+      "Bash(terraform state push *)",
+      "Bash(terraform state replace-provider *)",
+      "Bash(terraform state rm *)",
+      "Bash(terraform taint *)",
+      "Bash(terraform test *)",
+      "Bash(terraform untaint *)",
+      "Bash(terraform workspace delete *)"
+    ]
+  },
+  "sandbox": {
+    "allowUnsandboxedCommands": false,
+    "autoAllowBashIfSandboxed": true,
+    "enabled": true
+  },
+  "statusLine": {
+    "command": "jq -r '[.model.display_name + (.effort.level // \"\" | if . != \"\" then \" (\\(.))\" else . end), (.context_window.remaining_percentage // empty | \"ctx \\(.)% left\"), (.rate_limits.five_hour.used_percentage // empty | \"5h \\(100 - . | floor)% left\"), (.rate_limits.seven_day.used_percentage // empty | \"7d \\(100 - . | floor)% left\"), (.workspace.current_dir | split(\"/\") | last)] | join(\" | \")'",
+    "type": "command"
+  },
+  "theme": "auto",
+  "verbose": true
+}
