@@ -1,4 +1,13 @@
 ---
+- name: Add Claude Code repository
+  become: true
+  ansible.builtin.yum_repository:
+    baseurl: https://downloads.claude.ai/claude-code/rpm/stable
+    description: Claude Code
+    gpgcheck: true
+    gpgkey: https://downloads.claude.ai/keys/claude-code.asc
+    name: claude-code
+    state: present
 - name: Add GitHub CLI repository
   become: true
   ansible.builtin.yum_repository:
@@ -71,6 +80,7 @@
     state: present
     pkg:
       - btop
+      - claude-code
       - difftastic
       - eza
       - fd-find
