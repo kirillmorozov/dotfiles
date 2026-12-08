@@ -4,16 +4,20 @@
   ansible.builtin.yum_repository:
     baseurl: https://cli.github.com/packages/rpm
     description: GitHub CLI
-    gpgkey: https://cli.github.com/packages/githubcli-archive-keyring.gpg
+    gpgcheck: true
+    gpgkey: https://cli.github.com/packages/githubcli-archive-keyring.asc
     name: gh-cli
+    repo_gpgcheck: true
     state: present
 - name: Add Librewolf repository
   become: true
   ansible.builtin.yum_repository:
     baseurl: https://repo.librewolf.net
     description: LibreWolf Software Repository
+    gpgcheck: true
     gpgkey: https://repo.librewolf.net/pubkey.gpg
     name: librewolf
+    repo_gpgcheck: true
     state: present
 - name: Enable Wezterm Copr
   become: true
