@@ -15,7 +15,12 @@ email = "kirill.morozov@wandelbots.com"
 
 [ui]
 default-command = "log"
+diff-editor = "nvim-difftool"
 diff-formatter = ["difft", "--color=always", "$left", "$right"]
+
+[merge-tools.nvim-difftool]
+edit-args = ["-c", "packadd nvim.difftool", "-d", "$left", "$right"]
+program = "nvim"
 
 [templates]
 git_push_bookmark = '''
