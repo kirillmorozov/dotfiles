@@ -12,7 +12,7 @@
     filename: gh-cli
     state: present
     repo: >-
-      deb [arch={{ arch_map[ansible_architecture] }}
+      deb [arch={{ arch_map[ansible_facts['architecture']] }}
       signed-by={{ development_machine_gh_cli_keyring.dest }}]
       https://cli.github.com/packages stable main
 - name: Linux Mint packages installed
