@@ -16,7 +16,7 @@
   when: development_machine_wezterm_terminfo.rc != 0
   ansible.builtin.file:
     mode: "0755"
-    path: "{{ ansible_env.HOME }}/.terminfo"
+    path: "{{ ansible_facts['env']['HOME'] }}/.terminfo"
     state: directory
 - name: Compile WezTerm terminfo definition
   when: development_machine_wezterm_terminfo.rc != 0
@@ -26,7 +26,7 @@
       - tic
       - -x
       - -o
-      - "{{ ansible_env.HOME }}/.terminfo"
+      - "{{ ansible_facts['env']['HOME'] }}/.terminfo"
       - /tmp/wezterm.terminfo
 - name: Remove downloaded WezTerm terminfo definition
   when: development_machine_wezterm_terminfo.rc != 0
