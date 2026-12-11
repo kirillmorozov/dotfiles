@@ -39,7 +39,6 @@ jobs:
             starship
             task
             vim
-            wezterm
             zsh
 
       - name: Add labels based on changes

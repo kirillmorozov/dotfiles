@@ -19,10 +19,6 @@
     name: librewolf
     repo_gpgcheck: true
     state: present
-- name: Enable Wezterm Copr
-  become: true
-  community.general.copr:
-    name: wezfurlong/wezterm-nightly
 - name: Enable Ghostty Copr
   become: true
   community.general.copr:
@@ -98,5 +94,4 @@
       - uv
       - vim
       - vim-X11
-      - wezterm
       - yq

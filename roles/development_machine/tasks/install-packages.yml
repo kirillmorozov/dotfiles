@@ -51,15 +51,3 @@
   tags:
     - packages
     - starship
-- name: Install WezTerm terminfo
-  ansible.builtin.include_tasks:
-    file: install-wezterm-terminfo.yml
-    apply:
-      tags:
-        - packages
-        - terminfo
-        - wezterm
-  tags:
-    - packages
-    - terminfo
-    - wezterm
