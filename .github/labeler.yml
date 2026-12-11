@@ -16,6 +16,11 @@ CI:
   - head-branch:
       - ^ci
 
+Claude:
+  - changed-files:
+      - any-glob-to-any-file:
+          - claude/**/*
+
 Documentation:
   - changed-files:
       - any-glob-to-any-file:

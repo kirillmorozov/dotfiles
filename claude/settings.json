@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "enabledPlugins": {
+    "atlassian@claude-plugins-official": false,
+    "cc-skills-golang@samber": true,
+    "go@personal": true,
+    "gopls-lsp@claude-plugins-official": true,
+    "i-have-adhd@i-have-adhd": true,
+    "jj@personal": true,
+    "modern-go-guidelines@goland-claude-marketplace": true,
+    "ponytail@ponytail": true,
+    "shell@personal": true,
+    "skills@personal": true,
+    "terraform-skill@antonbabenko": true,
+    "yaml@personal": true
+  },
+  "extraKnownMarketplaces": {
+    "antonbabenko": {
+      "source": {
+        "repo": "antonbabenko/agent-plugins",
+        "source": "github"
+      }
+    },
+    "goland-claude-marketplace": {
+      "source": {
+        "repo": "JetBrains/go-modern-guidelines",
+        "source": "github"
+      }
+    },
+    "i-have-adhd": {
+      "source": {
+        "repo": "ayghri/i-have-adhd",
+        "source": "github"
+      }
+    },
+    "personal": {
+      "source": {
+        "repo": "kirillmorozov/agentic",
+        "source": "github"
+      }
+    },
+    "ponytail": {
+      "source": {
+        "repo": "DietrichGebert/ponytail",
+        "source": "github"
+      }
+    },
+    "samber": {
+      "source": {
+        "repo": "samber/cc",
+        "source": "github"
+      }
+    }
+  },
+  "model": "opus",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "medium"
+    },
+    "claude-sonnet-5-5": {
+      "effortLevel": "medium"
+    }
+  },
+  "outputStyle": "Concise",
+  "permissions": {
+    "defaultMode": "auto",
+    "deny": [
+      "Bash(git *)",
+      "Bash(terraform apply *)",
+      "Bash(terraform destroy *)",
+      "Bash(terraform force-unlock *)",
+      "Bash(terraform import *)",
+      "Bash(terraform refresh *)",
+      "Bash(terraform state mv *)",
+      "Bash(terraform state push *)",
+      "Bash(terraform state replace-provider *)",
+      "Bash(terraform state rm *)",
+      "Bash(terraform taint *)",
+      "Bash(terraform test *)",
+      "Bash(terraform untaint *)",
+      "Bash(terraform workspace delete *)"
+    ]
+  },
+  "pluginConfigs": {
+    "ponytail@ponytail": {
+      "options": {
+        "ledger": false,
+        "sendNames": false
+      }
+    }
+  },
+  "sandbox": {
+    "allowUnsandboxedCommands": false,
+    "autoAllowBashIfSandboxed": true,
+    "enabled": true
+  },
+  "statusLine": {
+    "command": "~/.claude/statusline.sh",
+    "type": "command"
+  },
+  "theme": "auto",
+  "verbose": true
+}
