@@ -16,5 +16,3 @@ development_machine_directory_mapping:
     target: "{{ development_machine_xdg_config_home }}/starship"
   - source: "{{ playbook_dir }}/vim"
     target: "{{ development_machine_xdg_config_home }}/vim"
-  - source: "{{ playbook_dir }}/wezterm"
-    target: "{{ development_machine_xdg_config_home }}/wezterm"
