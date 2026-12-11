@@ -23,11 +23,6 @@ Documentation:
   - head-branch:
       - ^docs
 
-Alacritty:
-  - changed-files:
-      - any-glob-to-any-file:
-          - alacritty/**/*
-
 Ansible:
   - changed-files:
       - any-glob-to-any-file:
