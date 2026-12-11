@@ -49,11 +49,6 @@ Git:
       - any-glob-to-any-file:
           - git/**/*
 
-Helix:
-  - changed-files:
-      - any-glob-to-any-file:
-          - helix/**/*
-
 Jujutsu:
   - changed-files:
       - any-glob-to-any-file:
