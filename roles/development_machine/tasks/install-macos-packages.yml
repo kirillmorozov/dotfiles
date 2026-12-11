@@ -12,7 +12,6 @@
       - glab
       - go-task
       - gopls
-      - helix
       - jj
       - jq
       - lazygit

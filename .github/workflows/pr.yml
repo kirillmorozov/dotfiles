@@ -34,7 +34,6 @@ jobs:
             fish
             ghostty
             git
-            helix
             jj
             neovim
             starship

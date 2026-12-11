@@ -87,7 +87,6 @@
       - go-task
       - golang
       - gopls
-      - helix
       - jj-cli
       - jq
       - librewolf
