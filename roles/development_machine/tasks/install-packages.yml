@@ -16,14 +16,10 @@
     apply:
       tags:
         - packages
-        - linux
-        - deb
         - linux_mint
   when: ansible_facts["distribution"] == "Linux Mint"
   tags:
     - packages
-    - linux
-    - deb
     - linux_mint
 - name: Install rpm packages
   ansible.builtin.include_tasks:
@@ -31,14 +27,10 @@
     apply:
       tags:
         - packages
-        - linux
-        - rpm
         - fedora
   when: ansible_facts["distribution"] == "Fedora"
   tags:
     - packages
-    - linux
-    - rpm
     - fedora
 - name: Install Rust programs using Cargo
   community.general.cargo:
