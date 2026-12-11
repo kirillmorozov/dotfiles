@@ -36,9 +36,7 @@ jobs:
             jj
             neovim
             starship
-            task
             vim
-            zsh
 
       - name: Add labels based on changes
         uses: actions/labeler@v7.0.0
