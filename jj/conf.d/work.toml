@@ -1,0 +1,13 @@
+--when.repositories = [
+  "~/Development/code.wabo.run",
+  "~/Development/github/wandelbotsgmbh",
+  "~/Development/github/wb-int",
+]
+
+[user]
+email = "kirill.morozov@wandelbots.com"
+
+[templates]
+commit_trailers = '''
+"Co-Authored-By: ChatGPT Astra 6.4 <noreply@openai.com>
+Co-Authored-By: Claude Fable 5.3 <noreply@anthropic.com>"'''
