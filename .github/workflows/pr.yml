@@ -29,7 +29,6 @@ jobs:
         with:
           scopes: |
             ansible
-            codex
             fish
             ghostty
             git

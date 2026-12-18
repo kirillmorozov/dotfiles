@@ -29,11 +29,6 @@ Ansible:
           - roles/**/*
           - bootstrap.yml
 
-codex:
-  - changed-files:
-      - any-glob-to-any-file:
-          - .codex/*
-
 Fish:
   - changed-files:
       - any-glob-to-any-file:
