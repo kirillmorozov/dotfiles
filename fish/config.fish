@@ -12,12 +12,6 @@ else
     set -gx EDITOR (command -s vim)
 end
 
-if command -q claude
-    set -gx AGENT claude
-else if command -q codex
-    set -gx AGENT codex
-end
-
 if command -q fdfind
     alias fd fdfind
 end
