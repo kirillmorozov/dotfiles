@@ -2,44 +2,34 @@
 vim.g.mapleader = " "
 vim.g.maplocalleader = " "
 
--- Install `lazy.nvim` plugin manager
-local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
-if not vim.uv.fs_stat(lazypath) then
-	vim.fn.system({
-		"git",
-		"clone",
-		"--filter=blob:none",
-		"--branch=stable",
-		"https://github.com/folke/lazy.nvim.git",
-		lazypath,
-	})
-end
+-- Skip unused builtin plugins
+vim.g.loaded_gzip = 1
+vim.g.loaded_matchit = 1
+vim.g.loaded_netrwPlugin = 1
+vim.g.loaded_tarPlugin = 1
+vim.g.loaded_tutor_mode_plugin = 1
 
--- Add lazy to the `runtimepath`, this allows us to `require` it.
----@diagnostic disable-next-line: undefined-field
-vim.opt.rtp:prepend(lazypath)
-
--- Set up lazy, and load `lua/plugins` folder
-require("lazy").setup({ import = "plugins" }, {
-	change_detection = {
-		enabled = false,
-		notify = false,
+local stable = vim.version.range("*") -- latest release tag
+vim.pack.add({
+	{
+		src = "https://github.com/rose-pine/neovim",
+		name = "rose-pine",
+		version = stable,
 	},
-	install = {
-		colorscheme = { "wildcharm" },
-		missing = false,
+	{ src = "https://github.com/echasnovski/mini.nvim", version = stable },
+	{ src = "https://github.com/stevearc/conform.nvim", version = stable },
+	"https://github.com/ibhagwan/fzf-lua",
+	"https://github.com/nvim-lua/plenary.nvim",
+	"https://github.com/kdheepak/lazygit.nvim",
+	{ src = "https://github.com/neovim/nvim-lspconfig", version = stable },
+	{ src = "https://github.com/j-hui/fidget.nvim", version = stable },
+	{ src = "https://github.com/folke/lazydev.nvim", version = stable },
+	{ src = "https://github.com/sQVe/sort.nvim", version = stable },
+	"https://github.com/fei6409/log-highlight.nvim",
+	{ src = "https://github.com/nvim-treesitter/nvim-treesitter", version = "main" },
+	{
+		src = "https://github.com/nvim-treesitter/nvim-treesitter-textobjects",
+		version = "main",
 	},
-	performance = {
-		rtp = {
-			disabled_plugins = {
-				"gzip",
-				"matchit",
-				"netrwPlugin",
-				"tarPlugin",
-				"tohtml",
-				"tutor",
-				"zipPlugin",
-			},
-		},
-	},
+	"https://github.com/folke/which-key.nvim",
 })
